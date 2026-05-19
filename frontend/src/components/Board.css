@@ -1,0 +1,37 @@
+.board-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.board-cell {
+  position: relative;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.board-cell:hover {
+  filter: brightness(1.3);
+}
+
+.board-cell.disabled {
+  cursor: default;
+}
+
+.board-cell.disabled:hover {
+  filter: none;
+}
+
+.board-probability {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f8fbff;
+  font-size: 13px;
+  font-weight: 700;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
+  pointer-events: none;
+}
